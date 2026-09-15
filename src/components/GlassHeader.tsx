@@ -6,11 +6,9 @@ import { motion, AnimatePresence } from "framer-motion";
 export default function GlassHeader() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const navItems = [
-    { href: "/#experience", label: "Experience" },
-    { href: "/#projects", label: "Projects" },
-    { href: "/#publications", label: "Publications" },
-    { href: "/#education", label: "Education" },
+    { href: "/", label: "Profile" },
     { href: "/interviews/", label: "Interviews" },
+    { href: "/perspectives/", label: "Perspectives" },
     { href: "/assets/", label: "Assets" },
   ];
 

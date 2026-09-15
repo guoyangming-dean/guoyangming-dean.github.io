@@ -43,10 +43,12 @@ function interviewIntroductionItems(introduction: string, fallback: string) {
                     </span>
                   </span>
                   <span class="interview-card-body">
-                    <span class="interview-card-introduction">
-                      {interviewIntroductionItems(interview.introduction, interview.slug).map((line) => (
-                        <span class="interview-card-introduction-item">{line}</span>
-                      ))}
+                    <span class="interview-key-statements">
+                      <span class="interview-key-statements-list">
+                        {interviewIntroductionItems(interview.introduction, interview.slug).map((line) => (
+                          <span class="interview-key-statement">{line}</span>
+                        ))}
+                      </span>
                     </span>
                   </span>
                 </a>
@@ -63,19 +65,20 @@ function interviewIntroductionItems(introduction: string, fallback: string) {
 <style>
   .interview-card-list {
     display: grid;
-    gap: 0.9rem;
+    gap: 1.25rem;
   }
 
   .interview-card {
-    background: color-mix(in oklab, var(--background) 86%, transparent);
-    border: 1px solid color-mix(in oklab, var(--muted-foreground) 26%, var(--border));
+    background: transparent;
+    border: 1px solid transparent;
     border-radius: 0.5rem;
     display: flex;
     flex-direction: column;
     min-height: 0;
-    overflow: hidden;
+    padding: 1.15rem 1.25rem 1.25rem;
     text-decoration: none;
-    box-shadow: 0 0.45rem 1.2rem color-mix(in oklab, var(--foreground) 5%, transparent);
+    box-shadow: none;
+    transform-origin: left center;
     transition:
       background-color 0.2s ease,
       border-color 0.2s ease,
@@ -85,10 +88,10 @@ function interviewIntroductionItems(introduction: string, fallback: string) {
 
   .interview-card:hover,
   .interview-card:focus-visible {
-    background: color-mix(in oklab, var(--color-purple-500) 5%, var(--background));
-    border-color: color-mix(in oklab, var(--color-purple-500) 32%, var(--border));
-    box-shadow: 0 1.1rem 2.6rem color-mix(in oklab, var(--color-purple-500) 12%, transparent);
-    transform: translateY(-0.16rem);
+    background: color-mix(in oklab, var(--background) 60%, transparent);
+    border-color: color-mix(in oklab, var(--color-purple-500) 20%, transparent);
+    box-shadow: 0 0.5rem 1rem color-mix(in oklab, var(--foreground) 10%, transparent);
+    transform: scale(1.012);
   }
 
   .interview-index-heading .interview-rights-notice {
@@ -96,74 +99,66 @@ function interviewIntroductionItems(introduction: string, fallback: string) {
   }
 
   .interview-card-header {
-    align-items: center;
-    background: linear-gradient(
-      90deg,
-      color-mix(in oklab, var(--color-purple-500) 7%, transparent),
-      color-mix(in oklab, var(--color-pink-500) 7%, transparent)
-    );
-    border-bottom: 1px solid color-mix(in oklab, var(--border) 58%, transparent);
     display: flex;
-    min-height: 3.75rem;
-    padding: 0.75rem 1.25rem;
-    transition: background 0.2s ease;
-  }
-
-  .interview-card:hover .interview-card-header,
-  .interview-card:focus-visible .interview-card-header {
-    background: linear-gradient(
-      90deg,
-      color-mix(in oklab, var(--color-purple-500) 11%, transparent),
-      color-mix(in oklab, var(--color-pink-500) 11%, transparent)
-    );
+    min-width: 0;
   }
 
   .interview-card-body {
+    display: block;
     min-width: 0;
-    padding: 1.05rem 1.25rem 1.15rem;
+    padding-top: 1rem;
   }
 
   .interview-card-title {
-    color: color-mix(in oklab, var(--foreground) 76%, transparent);
+    color: var(--foreground);
     display: block;
     font-size: 1.15rem;
-    font-weight: 650;
+    font-weight: 500;
     line-height: 1.35;
     overflow-wrap: anywhere;
-    transition: color 0.2s ease;
   }
 
-  .interview-card:hover .interview-card-title,
-  .interview-card:focus-visible .interview-card-title {
-    color: var(--color-purple-500);
+  .interview-key-statements {
+    background: color-mix(in oklab, var(--background) 80%, transparent);
+    border: 1px solid color-mix(in oklab, var(--color-purple-500) 20%, var(--border));
+    border-radius: 0.5rem;
+    box-shadow: 0 0.35rem 0.9rem color-mix(in oklab, var(--foreground) 5%, transparent);
+    display: block;
+    padding: 0.9rem 1rem 1rem;
   }
 
-  .interview-card-introduction {
+  .interview-key-statements-list {
+    display: grid;
+    gap: 0.58rem;
+  }
+
+  .interview-key-statement {
     color: var(--muted-foreground);
     display: grid;
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
     font-size: 0.92rem;
-    gap: 0.26rem;
-    line-height: 1.36;
+    gap: 0.62rem;
+    grid-template-columns: auto minmax(0, 1fr);
+    line-height: 1.5;
     overflow-wrap: anywhere;
   }
 
-  .interview-card-introduction-item {
-    background: color-mix(in oklab, var(--muted) 42%, transparent);
-    border: 1px solid color-mix(in oklab, var(--border) 68%, transparent);
-    border-radius: 0.42rem;
-    display: grid;
-    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-    gap: 0.38rem;
-    grid-template-columns: auto minmax(0, 1fr);
-    padding: 0.26rem 0.5rem;
-  }
-
-  .interview-card-introduction-item::before {
-    background: color-mix(in oklab, var(--color-purple-500) 62%, var(--muted-foreground));
+  .interview-key-statement::before {
+    background: var(--color-purple-400);
     border-radius: 999px;
     content: "";
-    height: 0.28rem;
-    margin-top: 0.55em;
-    width: 0.28rem;
+    height: 0.32rem;
+    margin-top: 0.58em;
+    width: 0.32rem;
+  }
+
+  @media (max-width: 640px) {
+    .interview-card {
+      padding: 1rem;
+    }
+
+    .interview-key-statements {
+      padding: 0.8rem 0.85rem 0.9rem;
+    }
   }
 </style>

@@ -4,13 +4,13 @@ import GlassHeader from "@/components/GlassHeader";
 import Footer from "@/components/Footer";
 import { getAssetsPageData } from "@/lib/assets";
 
-const { files, pictures, notes, docs } = await getAssetsPageData();
+const { papers, pictures, notes, docs } = await getAssetsPageData();
 
 const sections = [
   {
-    id: "files",
-    title: "Files",
-    items: files,
+    id: "papers",
+    title: "Papers",
+    items: papers,
   },
   {
     id: "pictures",
@@ -68,7 +68,7 @@ const sections = [
                   <div class="asset-empty">
                     No items yet.
                   </div>
-                ) : section.id === "files" ? (
+                ) : section.id === "papers" ? (
                   <div class="asset-list">
                     {section.items.map((item) => (
                       <a

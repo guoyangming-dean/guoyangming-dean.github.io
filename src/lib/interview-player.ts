@@ -255,6 +255,21 @@ function setupImageLightbox(interviewPage: HTMLElement) {
   });
 }
 
+function navigationScrollToHashTarget() {
+  const targetId = window.location.hash.slice(1);
+  if (!targetId) {
+    return;
+  }
+
+  const target = document.getElementById(targetId);
+  if (!target) {
+    return;
+  }
+
+  const targetTop = window.scrollY + target.getBoundingClientRect().top - 96;
+  window.scrollTo({ top: Math.max(0, targetTop), behavior: "auto" });
+}
+
 export function interviewPlayerMount() {
   const audio = document.querySelector<HTMLAudioElement>("[data-interview-audio]");
   const interviewPage = document.querySelector<HTMLElement>(".interview-page");
@@ -1016,4 +1031,11 @@ export function interviewPlayerMount() {
   if (interviewPage) {
     setupImageLightbox(interviewPage);
   }
+
+  navigationScrollToHashTarget();
+  window.addEventListener("hashchange", navigationScrollToHashTarget);
+  if (document.readyState !== "complete") {
+    window.addEventListener("load", navigationScrollToHashTarget, { once: true });
+  }
+  void document.fonts.ready.then(navigationScrollToHashTarget);
 }

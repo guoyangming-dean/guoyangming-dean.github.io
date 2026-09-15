@@ -1,9 +1,10 @@
 import { readdir, readFile } from "node:fs/promises";
 
 const ASSETS_ROOT = new URL("../../public/assets/", import.meta.url);
+const PAPERS_FILE = new URL("../../public/assets/files/papers.json", import.meta.url);
 const IMAGE_EXTENSIONS = new Set([".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg"]);
 
-type AssetFolder = "files" | "pictures" | "notes" | "docs";
+type AssetFolder = "pictures" | "notes" | "docs";
 
 export interface AssetEntry {
   name: string;
@@ -18,8 +19,20 @@ export interface NoteEntry extends AssetEntry {
   sourceHref: string;
 }
 
+export interface PaperEntry extends AssetEntry {
+  date: string;
+  sourceHref: string;
+}
+
+interface PaperCatalogEntry {
+  title: string;
+  date: string;
+  pdfUrl: string;
+  sourceUrl: string;
+}
+
 export interface AssetsPageData {
-  files: AssetEntry[];
+  papers: PaperEntry[];
   pictures: AssetEntry[];
   notes: NoteEntry[];
   docs: AssetEntry[];
@@ -63,34 +76,6 @@ function getPictureSortNumber(fileName: string) {
   return match ? Number(match[1]) : undefined;
 }
 
-function formatPaperTitle(rawTitle: string) {
-  return rawTitle
-    .replace(/%+/g, ": ")
-    .replace(/_+/g, " ")
-    .replace(/\s+/g, " ")
-    .replace(/\s+:/g, ":")
-    .replace(/:\s*/g, ": ")
-    .trim();
-}
-
-function parsePaperFileName(fileName: string) {
-  const baseName = stripExtension(fileName);
-  const match = baseName.match(/^(\d{4})(\d{2})_(.+)$/);
-
-  if (!match) {
-    return {
-      title: formatTitle(fileName),
-    };
-  }
-
-  const [, year, month, rawTitle] = match;
-
-  return {
-    title: formatPaperTitle(rawTitle),
-    date: `${year}-${month}`,
-  };
-}
-
 function assetHref(folder: AssetFolder, fileName: string) {
   return `/assets/${folder}/${encodeURIComponent(fileName)}`;
 }
@@ -105,25 +90,16 @@ async function readAssetFolder(folder: AssetFolder) {
     return entries
       .filter((entry) => entry.isFile() && !entry.name.startsWith("."))
       .map((entry) => {
-        const paperFile = folder === "files" ? parsePaperFileName(entry.name) : undefined;
         const pictureTitle = folder === "pictures" ? formatPictureTitle(entry.name) : undefined;
 
         return {
           name: entry.name,
-          title: paperFile?.title ?? pictureTitle ?? formatTitle(entry.name),
+          title: pictureTitle ?? formatTitle(entry.name),
           href: assetHref(folder, entry.name),
           extension: getExtension(entry.name).replace(".", "").toUpperCase() || "FILE",
-          date: paperFile?.date,
         };
       })
       .sort((left, right) => {
-        if (folder === "files") {
-          return (
-            (left.date ?? "").localeCompare(right.date ?? "") ||
-            left.title.localeCompare(right.title)
-          );
-        }
-
         if (folder === "pictures") {
           const leftNumber = getPictureSortNumber(left.name);
           const rightNumber = getPictureSortNumber(right.name);
@@ -151,6 +127,26 @@ async function readAssetFolder(folder: AssetFolder) {
     }
     throw error;
   }
+}
+
+async function getPaperEntries(): Promise<PaperEntry[]> {
+  const paperCatalog = JSON.parse(
+    await readFile(PAPERS_FILE, "utf-8")
+  ) as PaperCatalogEntry[];
+
+  return paperCatalog
+    .map((paper) => ({
+      name: paper.title,
+      title: paper.title,
+      href: paper.pdfUrl,
+      extension: "PDF",
+      date: paper.date,
+      sourceHref: paper.sourceUrl,
+    }))
+    .sort(
+      (left, right) =>
+        left.date.localeCompare(right.date) || left.title.localeCompare(right.title)
+    );
 }
 
 async function readNoteTitle(fileName: string) {
@@ -194,15 +190,15 @@ export async function getNoteContent(slug: string) {
 }
 
 export async function getAssetsPageData(): Promise<AssetsPageData> {
-  const [files, pictures, notes, docs] = await Promise.all([
-    readAssetFolder("files"),
+  const [papers, pictures, notes, docs] = await Promise.all([
+    getPaperEntries(),
     readAssetFolder("pictures"),
     getNoteEntries(),
     readAssetFolder("docs"),
   ]);
 
   return {
-    files,
+    papers,
     pictures: pictures.filter((entry) => IMAGE_EXTENSIONS.has(getExtension(entry.name))),
     notes,
     docs,

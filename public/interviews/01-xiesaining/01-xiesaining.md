@@ -4,13 +4,13 @@
 
 ### Introduction
 
--  “我没办法接受自己去做一个完全不一样的一个方向”
--  “所以解决视觉，就是解决智能本身”
--  “如果一个人，把政策评分作为自己的至高追求，那么他就是这个政策的牺牲品”
--  “他（[屠老师][zhuowen-tu]）要从头写起，大概有 5 万行的这样一个代码”
--  “他（[何恺明][kaiming-he]）每天除了这一个问题之外，不会想其他任何的东西”
-- “[飞飞老师](https://profiles.stanford.edu/fei-fei-li)最厉害的点在于，她是一个能够定义问题的人”
-- “[Yann][yann-lecun]是一个很有智慧的一个管理者”
+- 我没办法接受自己去做一个完全不一样的一个方向
+- 所以解决视觉，就是解决智能本身
+- 如果一个人，把政策评分作为自己的至高追求，那么他就是这个政策的牺牲品
+- 他（[屠老师][zhuowen-tu]）要从头写起，大概有 5 万行的这样一个代码
+- 他（[何恺明][kaiming-he]）每天除了这一个问题之外，不会想其他任何的东西
+- [飞飞老师](https://profiles.stanford.edu/fei-fei-li)最厉害的点在于，她是一个能够定义问题的人
+- [Yann][yann-lecun]是一个很有智慧的一个管理者
 
 ### Relationship
 
@@ -1303,7 +1303,7 @@
 
 [04:21:48,259 --> 04:21:54,031] 张小珺: 那，你们现在想构建的是一个新的抽象，在语言之外。
 
-[04:21:54,131 --> 04:23:07,605] 谢赛宁: 它是一个对，它是一个有点，它一定是一个 latent 的 representation。这件事情。人可以通过侧面的方式了解到，你到底学了什么样的一个 representation，或者说哪些 representation 的，哪些 representation 是有意义的。这件事情都没有问题。它不是一个完全的黑盒子，但它不是一个受限于语言的句法，跟逻辑的这样一个东西。这是我为什么说 LLM 完全不够 Bitter Lesson，就 Bitter Lesson 是说，你应该尽可能的减少 human knowledge。把你的这种所谓的，人类的傲慢，人类的傲慢，和他所谓的这种自大，这种傲慢，和他的所谓的这种聪明才智，以及这些所谓的，比较 clever 的这种 structure，尽可能减少，然后尽可能的多，用 search 跟 learning 的方式去找寻答案，但你可以想象，如果现在我们讨论的是怎么样，去刻画这个世界的话，语言就是这样一种 structure。语言是一个人类极其聪明的产物，它有精巧的设计。
+[04:21:54,131 --> 04:23:07,605] 谢赛宁: 它是一个对，它是一个有点，它一定是一个 latent 的 representation。这件事情。人可以通过侧面的方式了解到，你到底学了什么样的一个 representation，或者说哪些 representation 的，哪些 representation 是有意义的。这件事情都没有问题。它不是一个完全的黑盒子，但它不是一个受限于语言的句法，跟逻辑的这样一个东西。<span id="perspective-the-bitter-lesson" class="interview-perspective-anchor"></span>这是我为什么说 LLM 完全不够 Bitter Lesson，就 Bitter Lesson 是说，你应该尽可能的减少 human knowledge。把你的这种所谓的，人类的傲慢，人类的傲慢，和他所谓的这种自大，这种傲慢，和他的所谓的这种聪明才智，以及这些所谓的，比较 clever 的这种 structure，尽可能减少，然后尽可能的多，用 search 跟 learning 的方式去找寻答案，但你可以想象，如果现在我们讨论的是怎么样，去刻画这个世界的话，语言就是这样一种 structure。语言是一个人类极其聪明的产物，它有精巧的设计。
 
 [04:23:08,672 --> 04:23:12,810] 张小珺: 它本身就是，它都不是多和少的问题，它全都是。
 
@@ -1595,7 +1595,7 @@
 
 [05:34:03,723 --> 05:34:05,492] 张小珺: 就之前没有，你跟[恺明][kaiming-he]熟。
 
-[05:34:05,492 --> 05:37:53,720] 谢赛宁: 肯定没有。是的，但我认为，[Yann][yann-lecun] 是一个人，真的是对，他也能够去扭曲这个 reality field，他非常厉害。每次我开始对一些事情有所怀疑，我都会愿意找他聊一聊。他很容易就让他身边的人。至少我是这么感觉的，感受到某种宁静，感受到觉得，这些 challenge 不是 challenge，前方的路一片光明。对他是有这样能力的，然后而且，当然，他的 research 的 vision，我也非常敬佩。敬佩，就我刚刚说的很多，比如说什么是 [World Model][world-models]，为什么要 filter 这个信息？这个本质也是 JEPA，他提出的这个 JEPA 思想的一个内核。也就是说你不能做 general model，你不能把所有东西都记住，都重建出来。你需要在一个 abstract representation space，一个抽象的表征空间里面去做预测，这是 JEPA 的内核。但我想说这件事情是，[Yann][yann-lecun] 我认为很知行合一的，他这个人本身很 JEPA 的，他一以贯之的在坚持他的很多，这个，这个逻辑，和他认为正确的事情。这件事情，是不受到外界的任何事情的干扰，但这件事情不代表，他完全是一个固执的，听不进去任何话的人，其实也不是这样。他有些时候他错了，有些时候他对了，他大部分时候是对的，但他其实是能听进去大家说的话的。并且他也说过，就有一个。之前有一个新闻稿是说是 [Yann][yann-lecun]，can't be moved。就 [Yann LeCun][yann-lecun] 永远不能被移动，谁也不能这个，移动他，欧，也就是说他固执是吗，也就是说他太固执，[Yann][yann-lecun] 说，我完全可以被 move，完全可以被移动，但我需要基于事实来被 move。而不是一些人告诉我应该怎么做，我去怎么做，我才会 move。所以当初在 [Meta][meta] 的时候其实，也有很多人告诉他说，我们现在 [Meta][meta] 要去做 Large Language Model，我们要做很多这些事情。你不能在外面再说这些话了，你不能说。天天 diss 这个 Large Language Model 不 work，[Yann][yann-lecun] 完全不能接受，[Yann][yann-lecun] 说我作为一个科学家的正直，my integrity as a scientist cannot accept this，所以我认为这件事情我也很敬佩。我认为他真的，他说的话，不是因为现在什么东西，成为了一个热点。他才去这么说的，都可以追根溯源？包括他在讲 [World Model][world-models] 这件事情，也不是最近 [World Model][world-models] 火了才说的，也是，很多年前他就已经在提这件事了。他还有一个这个很好的论文，我，我真的推荐给我身边的每一个人去看。叫做这个，[《A Path Towards Autonomous Machine Intelligence》][ami-position-paper]（通向自主机器智能之路），他一个 position paper，也是一个观点性的一个论文。这时候你就会发现，他思想里面还是有很多的 layer 的。这个 layer 其实又是以一种非常工程化，可实现的。或者说数学化的表达把它罗列在这了。所以你看他别人问他说，[Yann][yann-lecun] 这个 [World Model][world-models] 到底是什么，的时候。他从来不会说一些比较 high level 的这种，这种相对来说比较，比较虚无的这种概念。他永远要给你写公式的，他永远会。
+[05:34:05,492 --> 05:37:53,720] 谢赛宁: 肯定没有。是的，但我认为，[Yann][yann-lecun] 是一个人，真的是对，他也能够去扭曲这个 reality field，他非常厉害。每次我开始对一些事情有所怀疑，我都会愿意找他聊一聊。他很容易就让他身边的人。至少我是这么感觉的，感受到某种宁静，感受到觉得，这些 challenge 不是 challenge，前方的路一片光明。对他是有这样能力的，然后而且，当然，他的 research 的 vision，我也非常敬佩。敬佩，就我刚刚说的很多，比如说什么是 [World Model][world-models]，为什么要 filter 这个信息？这个本质也是 JEPA，他提出的这个 JEPA 思想的一个内核。也就是说你不能做 general model，你不能把所有东西都记住，都重建出来。你需要在一个 abstract representation space，一个抽象的表征空间里面去做预测，这是 JEPA 的内核。但我想说这件事情是，[Yann][yann-lecun] 我认为很知行合一的，他这个人本身很 JEPA 的，他一以贯之的在坚持他的很多，这个，这个逻辑，和他认为正确的事情。这件事情，是不受到外界的任何事情的干扰，但这件事情不代表，他完全是一个固执的，听不进去任何话的人，其实也不是这样。他有些时候他错了，有些时候他对了，他大部分时候是对的，但他其实是能听进去大家说的话的。并且他也说过，就有一个。之前有一个新闻稿是说是 [Yann][yann-lecun]，can't be moved。就 [Yann LeCun][yann-lecun] 永远不能被移动，谁也不能这个，移动他，欧，也就是说他固执是吗，也就是说他太固执，[Yann][yann-lecun] 说，我完全可以被 move，完全可以被移动，但我需要基于事实来被 move。而不是一些人告诉我应该怎么做，我去怎么做，我才会 move。所以当初在 [Meta][meta] 的时候其实，也有很多人告诉他说，我们现在 [Meta][meta] 要去做 Large Language Model，我们要做很多这些事情。你不能在外面再说这些话了，你不能说。天天 diss 这个 Large Language Model 不 work，[Yann][yann-lecun] 完全不能接受，[Yann][yann-lecun] 说我作为一个科学家的正直，my integrity as a scientist cannot accept this，所以我认为这件事情我也很敬佩。我认为他真的，他说的话，不是因为现在什么东西，成为了一个热点。他才去这么说的，都可以追根溯源？包括他在讲 [World Model][world-models] 这件事情，也不是最近 [World Model][world-models] 火了才说的，也是，很多年前他就已经在提这件事了。他还有一个这个很好的论文，我，我真的推荐给我身边的每一个人去看。叫做这个，<span id="perspective-a-path-towards-autonomous-machine-intelligence" class="interview-perspective-anchor"></span>[《A Path Towards Autonomous Machine Intelligence》][ami-position-paper]（通向自主机器智能之路），他一个 position paper，也是一个观点性的一个论文。这时候你就会发现，他思想里面还是有很多的 layer 的。这个 layer 其实又是以一种非常工程化，可实现的。或者说数学化的表达把它罗列在这了。所以你看他别人问他说，[Yann][yann-lecun] 这个 [World Model][world-models] 到底是什么，的时候。他从来不会说一些比较 high level 的这种，这种相对来说比较，比较虚无的这种概念。他永远要给你写公式的，他永远会。
 
 [05:37:53,720 --> 05:37:54,254] 张小珺: 现在也会。
 

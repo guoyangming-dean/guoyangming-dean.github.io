@@ -4,7 +4,13 @@
 
 ### Introduction
 
-本稿整理姚顺宇访谈，覆盖模型能力、Agent产品、Coding、机器人、物理训练、Anthropic经历、Gemini选择与组织判断。
+- 大家已经开始不那么担心 AI 是不是能够做得到，而是担心这件事是不是被良好定义
+- 现在更难的事情，是想明白要去做什么
+- 模型要做到：train with finite context, use as infinite context
+- 机器人的模型还没有到 GPT-1 的时刻，大家还没有想明白怎么 scale up
+- 个人英雄主义时代对于 language model 来说可能过去了
+- 这个行业最重要的特质就是靠谱、做事细，然后对自己做的事负责任
+- 纯做语言模型已经不是一个蓝海了，末班车已经发车了
 
 ### Relationship
 
