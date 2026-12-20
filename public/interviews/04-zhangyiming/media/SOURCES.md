@@ -21,7 +21,6 @@
 | wang-xing-2009.jpg | X／Media／Lab | [Commons](https://commons.wikimedia.org/wiki/File:Wang_Xing_in_2009.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)；使用 Commons 缩略图版本 |
 | joseph-pulitzer.jpg | Unknown authorUnknown author | [Commons](https://commons.wikimedia.org/wiki/File:Joseph_Pulitzer_AP.jpg) | Public domain；使用 Commons 缩略图版本 |
 | zuckerberg-2018.jpg | Anthony Quintano from Honolulu, HI, United States | [Commons](https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_F8_2018_Keynote_(41118888764).jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)；使用 Commons 缩略图版本 |
-| motherboard.jpg | Evan-Amos | [Commons](https://commons.wikimedia.org/wiki/File:A790GXH-128M-Motherboard.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)；使用 Commons 缩略图版本 |
 
 ## 配图规则
 
