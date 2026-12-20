@@ -474,9 +474,14 @@ export async function getInterviewEntries(): Promise<InterviewEntry[]> {
     })
   );
 
-  return interviews.sort((left, right) =>
-    left.name.localeCompare(right.name, undefined, { numeric: true })
-  );
+  const featuredOrder = ["01-xiesaining", "04-zhangyiming"];
+  return interviews.sort((left, right) => {
+    const leftOrder = featuredOrder.indexOf(left.slug);
+    const rightOrder = featuredOrder.indexOf(right.slug);
+    const priority = (leftOrder < 0 ? featuredOrder.length : leftOrder)
+      - (rightOrder < 0 ? featuredOrder.length : rightOrder);
+    return priority || left.name.localeCompare(right.name, undefined, { numeric: true });
+  });
 }
 
 export async function getInterviewEntry(slug: string) {
