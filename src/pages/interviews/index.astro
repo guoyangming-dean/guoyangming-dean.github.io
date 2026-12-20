@@ -3,8 +3,20 @@ import Layout from "@/layouts/Layout.astro";
 import GlassHeader from "@/components/GlassHeader";
 import Footer from "@/components/Footer";
 import { getInterviewEntries } from "@/lib/interviews";
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import xiePortrait from "@/assets/interview-portraits/xie-saining.png";
+import zhangPortrait from "@/assets/interview-portraits/zhang-yiming.png";
+import luoPortrait from "@/assets/interview-portraits/luo-fuli.jpg";
+import yaoPortrait from "@/assets/interview-portraits/yao-shunyu-physics.jpg";
 
 const interviews = await getInterviewEntries();
+const interviewPortraits: Record<string, { image: ImageMetadata; name: string; position: string }> = {
+  "01-xiesaining": { image: xiePortrait, name: "谢赛宁", position: "50% 25%" },
+  "04-zhangyiming": { image: zhangPortrait, name: "张一鸣", position: "50% 35%" },
+  "02-luofuli": { image: luoPortrait, name: "罗福莉", position: "50% 35%" },
+  "03-yaoshunyu-universe": { image: yaoPortrait, name: "姚顺宇", position: "50% 35%" },
+};
 
 function interviewIntroductionItems(introduction: string, fallback: string) {
   return (introduction || fallback)
@@ -38,6 +50,17 @@ function interviewIntroductionItems(introduction: string, fallback: string) {
               {interviews.map((interview) => (
                 <a href={interview.href} class="interview-card">
                   <span class="interview-card-header">
+                    {interviewPortraits[interview.slug] && (
+                      <Image
+                        src={interviewPortraits[interview.slug].image}
+                        alt={`${interviewPortraits[interview.slug].name}的头像`}
+                        width={160}
+                        format="webp"
+                        quality={85}
+                        class="interview-card-portrait"
+                        style={{ objectPosition: interviewPortraits[interview.slug].position }}
+                      />
+                    )}
                     <span class="interview-card-title">
                       {interview.title}
                     </span>
@@ -99,8 +122,20 @@ function interviewIntroductionItems(introduction: string, fallback: string) {
   }
 
   .interview-card-header {
+    align-items: center;
     display: flex;
+    gap: 1rem;
     min-width: 0;
+  }
+
+  .interview-card-portrait {
+    background: var(--muted);
+    border: 2px solid color-mix(in oklab, var(--color-purple-400) 25%, var(--border));
+    border-radius: 50%;
+    flex: 0 0 auto;
+    height: 5rem;
+    object-fit: cover;
+    width: 5rem;
   }
 
   .interview-card-body {
@@ -153,6 +188,15 @@ function interviewIntroductionItems(introduction: string, fallback: string) {
   }
 
   @media (max-width: 640px) {
+    .interview-card-header {
+      gap: 0.75rem;
+    }
+
+    .interview-card-portrait {
+      height: 4rem;
+      width: 4rem;
+    }
+
     .interview-card {
       padding: 1rem;
     }
