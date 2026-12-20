@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="698" viewBox="0 0 720 698" role="img" aria-labelledby="title desc">
+<title id="title">一个简化的新增股融资例子</title><desc id="desc">纯示例 · 不代表本期任何一笔真实交易；投前估值｜800 万：假设本轮投资之前的股权估值；新增投资｜200 万：假设全部为进入公司的新增股资金；投后估值｜1,000 万：800 万 + 200 万；新投资人的比例｜20%：200 万 ÷ 1,000 万；忽略其他安排</desc>
+<rect width="720" height="698" rx="24" fill="#f4f2ed"/>
+<g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#243b3b">
+<text x="44" y="64" font-size="30" font-weight="600">一个简化的新增股融资例子</text>
+<text x="44" y="103" font-size="20" fill="#5d6d6d">纯示例 · 不代表本期任何一笔真实交易</text>
+<rect x="44" y="135" width="632" height="98" rx="14" fill="#fff" stroke="#cbd7d0"/>
+<text x="69" y="174" font-size="25" font-weight="600">投前估值｜800 万</text>
+<text x="69" y="209" font-size="20" fill="#5d6d6d">假设本轮投资之前的股权估值</text>
+<rect x="44" y="257" width="632" height="98" rx="14" fill="#fff" stroke="#cbd7d0"/>
+<text x="69" y="296" font-size="25" font-weight="600">新增投资｜200 万</text>
+<text x="69" y="331" font-size="20" fill="#5d6d6d">假设全部为进入公司的新增股资金</text>
+<rect x="44" y="379" width="632" height="98" rx="14" fill="#fff" stroke="#cbd7d0"/>
+<text x="69" y="418" font-size="25" font-weight="600">投后估值｜1,000 万</text>
+<text x="69" y="453" font-size="20" fill="#5d6d6d">800 万 + 200 万</text>
+<rect x="44" y="501" width="632" height="98" rx="14" fill="#fff" stroke="#cbd7d0"/>
+<text x="69" y="540" font-size="25" font-weight="600">新投资人的比例｜20%</text>
+<text x="69" y="575" font-size="20" fill="#5d6d6d">200 万 ÷ 1,000 万；忽略其他安排</text>
+<text x="44" y="673" font-size="18" fill="#5d6d6d">本站绘制 · 参考 YC 融资指南；不含债务与期权调整</text>
+</g></svg>

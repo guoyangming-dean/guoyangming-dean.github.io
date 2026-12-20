@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="576" viewBox="0 0 720 576" role="img" aria-labelledby="title desc">
+<title id="title">关系与兴趣：两种匹配线索</title><desc id="desc">概念对照 · 不是某个平台的内部系统图；社交关系：谁关注谁？谁与谁有关联？；内容兴趣：当前对什么内容可能感兴趣？；信息流组织：关系、内容与行为可以共同参与排序</desc>
+<rect width="720" height="576" rx="24" fill="#f4f2ed"/>
+<g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#243b3b">
+<text x="44" y="64" font-size="30" font-weight="600">关系与兴趣：两种匹配线索</text>
+<text x="44" y="103" font-size="20" fill="#5d6d6d">概念对照 · 不是某个平台的内部系统图</text>
+<rect x="44" y="135" width="632" height="98" rx="14" fill="#fff" stroke="#cbd7d0"/>
+<text x="69" y="174" font-size="25" font-weight="600">社交关系</text>
+<text x="69" y="209" font-size="20" fill="#5d6d6d">谁关注谁？谁与谁有关联？</text>
+<rect x="44" y="257" width="632" height="98" rx="14" fill="#fff" stroke="#cbd7d0"/>
+<text x="69" y="296" font-size="25" font-weight="600">内容兴趣</text>
+<text x="69" y="331" font-size="20" fill="#5d6d6d">当前对什么内容可能感兴趣？</text>
+<rect x="44" y="379" width="632" height="98" rx="14" fill="#fff" stroke="#cbd7d0"/>
+<text x="69" y="418" font-size="25" font-weight="600">信息流组织</text>
+<text x="69" y="453" font-size="20" fill="#5d6d6d">关系、内容与行为可以共同参与排序</text>
+<text x="44" y="551" font-size="18" fill="#5d6d6d">本站绘制 · 参考社交图谱与推荐系统资料</text>
+</g></svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="576" viewBox="0 0 720 576" role="img" aria-labelledby="title desc">
+<title id="title">主动订阅与个性化推荐</title><desc id="desc">对照示意 · 两种方式可以并存；RSS 订阅：用户先选择来源，阅读器汇总更新；推荐信息流：系统按上下文、内容与行为组织候选；Google Reader｜2013 年关闭：关闭一项阅读器服务，不等于 RSS 消失</desc>
+<rect width="720" height="576" rx="24" fill="#f4f2ed"/>
+<g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#243b3b">
+<text x="44" y="64" font-size="30" font-weight="600">主动订阅与个性化推荐</text>
+<text x="44" y="103" font-size="20" fill="#5d6d6d">对照示意 · 两种方式可以并存</text>
+<rect x="44" y="135" width="632" height="98" rx="14" fill="#fff" stroke="#cbd7d0"/>
+<text x="69" y="174" font-size="25" font-weight="600">RSS 订阅</text>
+<text x="69" y="209" font-size="20" fill="#5d6d6d">用户先选择来源，阅读器汇总更新</text>
+<rect x="44" y="257" width="632" height="98" rx="14" fill="#fff" stroke="#cbd7d0"/>
+<text x="69" y="296" font-size="25" font-weight="600">推荐信息流</text>
+<text x="69" y="331" font-size="20" fill="#5d6d6d">系统按上下文、内容与行为组织候选</text>
+<rect x="44" y="379" width="632" height="98" rx="14" fill="#fff" stroke="#cbd7d0"/>
+<text x="69" y="418" font-size="25" font-weight="600">Google Reader｜2013 年关闭</text>
+<text x="69" y="453" font-size="20" fill="#5d6d6d">关闭一项阅读器服务，不等于 RSS 消失</text>
+<text x="44" y="551" font-size="18" fill="#5d6d6d">本站整理 · 参考 Google 公告与推荐系统课程</text>
+</g></svg>
