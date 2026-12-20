@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="698" viewBox="0 0 720 698" role="img" aria-labelledby="title desc">
+<title id="title">推荐列表怎样形成</title><desc id="desc">常见三阶段架构 · 不代表字节跳动内部实现；候选生成 / 召回：从海量内容中快速找出一批候选；评分 / 排序：比较候选与当前用户的相关程度；重排 / 约束：考虑多样性、新鲜度等因素；推荐列表：呈现经过筛选与调整的内容</desc>
+<rect width="720" height="698" rx="24" fill="#f4f2ed"/>
+<g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#243b3b">
+<text x="46" y="64" font-size="31" font-weight="600">推荐列表怎样形成</text>
+<text x="46" y="103" font-size="20" fill="#5d6d6d">常见三阶段架构 · 不代表字节跳动内部实现</text>
+<rect x="44" y="135" width="632" height="98" rx="14" fill="#fff" stroke="#cbd7d0"/>
+<circle cx="79" cy="171" r="16" fill="#2c655b"/>
+<text x="79" y="178" text-anchor="middle" font-size="20" fill="#fff">1</text>
+<text x="111" y="175" font-size="25" font-weight="600">候选生成 / 召回</text>
+<text x="111" y="209" font-size="20" fill="#5d6d6d">从海量内容中快速找出一批候选</text>
+<path d="M360 236 v15 m-6 -6 6 6 6 -6" fill="none" stroke="#8a9f96" stroke-width="2"/>
+<rect x="44" y="257" width="632" height="98" rx="14" fill="#fff" stroke="#cbd7d0"/>
+<circle cx="79" cy="293" r="16" fill="#2c655b"/>
+<text x="79" y="300" text-anchor="middle" font-size="20" fill="#fff">2</text>
+<text x="111" y="297" font-size="25" font-weight="600">评分 / 排序</text>
+<text x="111" y="331" font-size="20" fill="#5d6d6d">比较候选与当前用户的相关程度</text>
+<path d="M360 358 v15 m-6 -6 6 6 6 -6" fill="none" stroke="#8a9f96" stroke-width="2"/>
+<rect x="44" y="379" width="632" height="98" rx="14" fill="#fff" stroke="#cbd7d0"/>
+<circle cx="79" cy="415" r="16" fill="#2c655b"/>
+<text x="79" y="422" text-anchor="middle" font-size="20" fill="#fff">3</text>
+<text x="111" y="419" font-size="25" font-weight="600">重排 / 约束</text>
+<text x="111" y="453" font-size="20" fill="#5d6d6d">考虑多样性、新鲜度等因素</text>
+<path d="M360 480 v15 m-6 -6 6 6 6 -6" fill="none" stroke="#8a9f96" stroke-width="2"/>
+<rect x="44" y="501" width="632" height="98" rx="14" fill="#fff" stroke="#cbd7d0"/>
+<circle cx="79" cy="537" r="16" fill="#2c655b"/>
+<text x="79" y="544" text-anchor="middle" font-size="20" fill="#fff">4</text>
+<text x="111" y="541" font-size="25" font-weight="600">推荐列表</text>
+<text x="111" y="575" font-size="20" fill="#5d6d6d">呈现经过筛选与调整的内容</text>
+<text x="46" y="673" font-size="18" fill="#5d6d6d">本站绘制 · 参考 Google 推荐系统课程</text>
+</g></svg>
