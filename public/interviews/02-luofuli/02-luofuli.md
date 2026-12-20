@@ -1005,7 +1005,7 @@
 [hybrid-attention]: https://arxiv.org/abs/2601.02780
 [kimi]: https://www.kimi.com/
 [leijun]: https://ir.mi.com/board-member-management/lei-jun
-[luofuli]: https://zh.wikipedia.org/wiki/%E7%BD%97%E7%A6%8F%E8%8E%89
+[luofuli]: https://luofuli.github.io/
 [mimo]: https://arxiv.org/abs/2601.02780
 [mla]: https://arxiv.org/abs/2502.14837
 [moe]: https://arxiv.org/abs/1701.06538

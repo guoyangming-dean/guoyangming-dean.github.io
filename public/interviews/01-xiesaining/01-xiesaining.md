@@ -1888,13 +1888,13 @@
 [brooklyn-bridge]: https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml
 [manhattan-bridge]: https://www.nyc.gov/html/dot/html/infrastructure/manhattan-bridge.shtml
 [nyu]: https://www.nyu.edu/
-[martin-scorsese]: https://www.imdb.com/name/nm0000217/
+[martin-scorsese]: https://www.festival-cannes.com/en/p/martin-scorsese/
 [world-models]: https://arxiv.org/abs/1803.10122
 [model-predictive-control]: https://web.stanford.edu/~boyd/papers/code_gen_rhc.html
 [shen-enshao]: https://acm.sjtu.edu.cn/%E7%8F%AD%E7%BA%A7%E4%BB%8B%E7%BB%8D/%E4%BB%BB%E8%AF%BE%E6%95%99%E5%B8%88/%E5%B8%B8%E4%BB%BB%E6%95%99%E5%B8%88/%E6%B2%88%E6%81%A9%E7%BB%8D
 [what-is-mathematics]: https://academic.oup.com/book/52817
 [richard-courant]: https://math.nyu.edu/people/profiles/COURANT_Richard.html
-[herbert-robbins]: https://en.wikipedia.org/wiki/Herbert_Robbins
+[herbert-robbins]: https://mathshistory.st-andrews.ac.uk/Biographies/Robbins/
 [ian-stewart]: https://ianstewartjoat.weebly.com/
 [courant]: https://cims.nyu.edu/
 [bcmi-sjtu]: https://bcmi.sjtu.edu.cn/index.cn.html
@@ -1958,7 +1958,7 @@
 [john-schulman]: http://joschu.net/
 [piotr-dollar]: https://pdollar.github.io/
 [ross-girshick]: https://rossgirshick.info/
-[hannah-arendt]: https://www.britannica.com/biography/Hannah-Arendt
+[hannah-arendt]: https://hac.bard.edu/about/hannaharendt/
 [cambrian-s]: https://arxiv.org/abs/2511.04670
 [self-supervised-learning]: https://en.wikipedia.org/wiki/Self-supervised_learning
 [unsupervised-learning]: https://en.wikipedia.org/wiki/Unsupervised_learning
@@ -2003,7 +2003,7 @@
 [ken-liu]: https://kenliu.name/
 [pluribus]: https://www.imdb.com/title/tt34020845/
 [no-other-choice]: https://www.imdb.com/title/tt33452914/
-[park-chan-wook]: https://www.imdb.com/name/nm0661791/
+[park-chan-wook]: https://www.festival-cannes.com/en/p/chan-wook-park/
 [runway-ai-film-festival]: https://aiff.runwayml.com/
 [total-pixel-space]: https://aiff.runwayml.com/
 [geb]: https://www.hachettebookgroup.com/titles/douglas-r-hofstadter/godel-escher-bach/9780465026562/?lens=basic-books
